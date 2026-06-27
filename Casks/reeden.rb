@@ -1,6 +1,6 @@
 cask "reeden" do
-  version "1.34.1+656"
-  sha256 "19660b47fa7141f8125186e3dac6324e46df33087c330426c87598c6e3c4c25f"
+  version "1.35.1+669"
+  sha256 "6a91aa96a90f6701a7c6a68c60c35cf060bd63ddb055c3e93bc1bf6118c9ff26"
 
   on_macos do
     url "https://download.reeden.app/Reeden/#{version}/Reeden-#{version}-macos.dmg"

@@ -29,7 +29,7 @@ jobs:
         uses: actions/checkout@v4
       
       - name: Tap skaifun/tap
-        run: brew tap "${GITHUB_REPOSITORY}" "$(pwd)"
+        run: brew tap skaifun/tap
 
       - name: Configure Git user
         run: |
@@ -43,7 +43,7 @@ jobs:
           CASKS: ${{ inputs.casks }}
         continue-on-error: true
         run: |
-          BREW_BUMP=(brew bump --no-fork --open-pr --casks --tap="${GITHUB_REPOSITORY}")
+          BREW_BUMP=(brew bump --no-fork --open-pr --casks --tap=skaifun/tap)
           if [[ -n "${CASKS-}" ]]; then
             xargs "${BREW_BUMP[@]}" <<<"${CASKS}"
           else
